@@ -1,3 +1,14 @@
-for (let i = 0; i < 3; i++) {
-  setTimeout(() => console.log(i), 0);
-}
+console.log("A");
+setTimeout(() => console.log("B"), 0);
+Promise.resolve()
+  .then(() => {
+    console.log("C");
+    setTimeout(() => console.log("D"), 0);
+  })
+  .then(() => console.log("E"));
+setTimeout(() => {
+  console.log("F");
+  Promise.resolve().then(() => console.log("G"));
+}, 0);
+console.log("H");
+console.log("k");
