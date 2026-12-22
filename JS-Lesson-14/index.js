@@ -39,7 +39,7 @@ function shipOrder(order) {
   });
 }
 
-console.log("E-commerce system started");
+console.log("E-commerce system is started");
 
 placeOrder()
   .then((order) => {
