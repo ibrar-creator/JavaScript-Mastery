@@ -8,7 +8,7 @@ Promise.resolve()
   .then(() => console.log("E"));
 setTimeout(() => {
   console.log("F");
-  Promise.resolve().then(() => console.log("GEF"));
+  Promise.resolve().then(() => console.log("GF"));
 }, 0);
 console.log("H");
 console.log("k");
