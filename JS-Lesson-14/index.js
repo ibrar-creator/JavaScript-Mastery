@@ -57,5 +57,5 @@ placeOrder()
     console.log("Error:", error.message);
   })
   .finally(() => {
-    console.log("Order process finished");
+    console.log("Order process is finished");
   });
