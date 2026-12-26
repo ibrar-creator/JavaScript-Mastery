@@ -47,7 +47,7 @@ placeOrder()
     return processPayment(order);
   })
   .then((paidOrder) => {
-    console.log("2. Payment completed:", paidOrder);
+    console.log("2. Payment method completed:", paidOrder);
     return shipOrder(paidOrder);
   })
   .then((shippedOrder) => {
