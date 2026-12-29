@@ -5,7 +5,7 @@ function placeOrder() {
       resolve({
         orderId: 1001,
         product: "Laptop",
-        price: 15000
+        price: 1500
       });
     }, 1500);
   });
