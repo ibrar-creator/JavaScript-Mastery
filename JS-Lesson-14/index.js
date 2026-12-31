@@ -3,7 +3,7 @@ function placeOrder() {
   return new Promise((resolve) => {
     setTimeout(() => {
       resolve({
-        orderId: 1001,
+        orderId: 101,
         product: "Laptop",
         price: 1500
       });
