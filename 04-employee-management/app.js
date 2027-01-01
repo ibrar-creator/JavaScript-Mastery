@@ -54,7 +54,7 @@ for (const employee of employees) {
 // display employees with salary greater than 70000
 console.log("\n=== EMPLOYEES WITH SALARY GREATER THAN 70000 ===");
 for (const employee of employees) {
-  if (employee.salary > 70000) {
+  if (employee.salary > 7000) {
     console.log(employee.name);
   }
 }
